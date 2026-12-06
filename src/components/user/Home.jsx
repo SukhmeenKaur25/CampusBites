@@ -35,7 +35,7 @@ function Home(){
               Explore Menu
             </a>
             {/* FIX 2: Magnific popup video trigger */}
-            <a
+            {/* <a
               href="https://www.youtube.com/watch?v=RXv_uIN6e-Y"
               className="magnific_popup btn-play popup-youtube"
             >
@@ -43,7 +43,7 @@ function Home(){
                 <i className="fas fa-play" />
               </div>
               <span>Watch Our Story</span>
-            </a>
+            </a> */}
           </div>
           <div className="hstats d-flex gap-3 flex-wrap mt-4">
             <div className="hstat">
