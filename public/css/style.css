@@ -451,17 +451,17 @@ section {
 .fcard.fc1 {
   top: 55px;
   left: -15px;
-  animation: fltc 4s ease-in-out infinite;
+  /* animation: fltc 4s ease-in-out infinite; */
 }
 .fcard.fc2 {
   bottom: 75px;
   right: -25px;
-  animation: fltc 4s ease-in-out infinite 1.5s;
+  /* animation: fltc 4s ease-in-out infinite 1.5s; */
 }
 .fcard.fc3 {
   top: 38%;
   right: -45px;
-  animation: fltc 4s ease-in-out infinite 0.8s;
+  /* animation: fltc 4s ease-in-out infinite 0.8s; */
 }
 @keyframes fltc {
   0%,
