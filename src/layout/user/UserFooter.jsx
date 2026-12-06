@@ -8,29 +8,13 @@ function UserFooter(){
       <div className="row g-5">
         <div className="col-lg-4">
           <div className="fnm">
-            Sar<span>ab</span>
+            Campus<span>Bites</span>
           </div>
           <p className="fdesc">
-            We bring the world's finest flavors together in a fast, friendly,
-            and affordable experience. Every meal crafted with love.
+            Campus Bites is an online canteen ordering system that allows students
+  to browse food items and place orders easily.
           </p>
-          <div className="fsoc">
-            <a href="#">
-              <i className="fab fa-facebook-f" />
-            </a>
-            <a href="#">
-              <i className="fab fa-instagram" />
-            </a>
-            <a href="#">
-              <i className="fab fa-twitter" />
-            </a>
-            <a href="#">
-              <i className="fab fa-youtube" />
-            </a>
-            <a href="#">
-              <i className="fab fa-tiktok" />
-            </a>
-          </div>
+          
         </div>
         <div className="col-sm-6 col-lg-2">
           <div className="ftit">Quick Links</div>
@@ -121,7 +105,7 @@ function UserFooter(){
               <i className="fas fa-map-marker-alt" />
             </div>
             <div className="fciinfo">
-              <strong>Address</strong>42 Flavor Street, Manhattan, NY 10001
+              <strong>Address</strong>DAV Institute of Engineering and Technology , Jalandhar
             </div>
           </div>
           <div className="fci">
@@ -129,7 +113,7 @@ function UserFooter(){
               <i className="fas fa-phone-alt" />
             </div>
             <div className="fciinfo">
-              <strong>Phone</strong>+1 (800) 123-4567
+              <strong>Phone</strong>+91 9417650581
             </div>
           </div>
           <div className="fci">
@@ -137,7 +121,7 @@ function UserFooter(){
               <i className="fas fa-envelope" />
             </div>
             <div className="fciinfo">
-              <strong>Email</strong>hello@sarabfood.com
+              <strong>Email</strong>campusBites@gmail.com
             </div>
           </div>
           <div className="fci">
@@ -145,7 +129,7 @@ function UserFooter(){
               <i className="fas fa-clock" />
             </div>
             <div className="fciinfo">
-              <strong>Hours</strong>Wed - Sun: 09 AM - 11 PM
+              <strong>Hours</strong>Mon - Fri: 09 AM - 3 PM
             </div>
           </div>
         </div>
@@ -155,33 +139,13 @@ function UserFooter(){
       <div className="container">
         <div className="d-flex justify-content-between align-items-center flex-wrap gap-2">
           <p>
-            © 2026 <span>Sarab Restaurant</span>. All Rights Reserved by{" "}
-            <a
-              target="_blank"
-              className="mx-0 fw-bold text-success"
-              href="https://bestwpware.com/"
-            >
-              Bestwpware
-            </a>
+            © 2026 <span>Campus Bites</span>. All Rights Reserved
             . Made with{" "}
             <span>
               <i className="fas fa-heart" />
             </span>{" "}
             <br />
-            Distributed by{" "}
-            <a
-              target="_blank"
-              className="mx-0 fw-bold text-success"
-              href="https://themewagon.com"
-            >
-              ThemeWagon
-            </a>
           </p>
-          <div>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms</a>
-            <a href="#">Cookies</a>
-          </div>
         </div>
       </div>
     </div>
