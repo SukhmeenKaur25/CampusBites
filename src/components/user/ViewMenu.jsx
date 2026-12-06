@@ -145,7 +145,7 @@ function ViewMenu() {
   className="madd"
   title="Add to Cart"
 >
-  <i className="fas fa-plus" /> Add
+  <i className="fas fa-plus" />
 </button>
                         </div>
                       </div>
