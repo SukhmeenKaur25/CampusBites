@@ -5,8 +5,8 @@ import { toast } from 'react-toastify'
 import UserServices from '../../services/UserServices'
 
 function Login() {
-  const [email, setEmail] = useState("admin@gmail.com")
-  const [password, setPassword] = useState("123456")
+  const [email, setEmail] = useState("")
+  const [password, setPassword] = useState("")
 
   const [load, setload] = useState(false)
   const nav = useNavigate()
