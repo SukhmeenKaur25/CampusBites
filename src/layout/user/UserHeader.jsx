@@ -85,11 +85,11 @@ function UserHeader() {
               </button>
             ) : (
               <>
-                <Link to="/login" className="btn btn-outline-primary">
+                <Link to="/login" className="btn btn-outline-danger">
                   Login
                 </Link>
 
-                <Link to="/register" className="btn btn-primary">
+                <Link to="/register" className="btn btn-danger">
                   Register
                 </Link>
               </>

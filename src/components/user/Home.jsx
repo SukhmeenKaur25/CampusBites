@@ -15,12 +15,12 @@ function Home(){
     <div className="container">
       <div className="row align-items-center g-5" style={{ minHeight: "88vh" }}>
         <div className="col-lg-6">
-          <div className="hbadge">
+          {/* <div className="hbadge">
             <div className="hbi">
               <i className="fas fa-star" />
             </div>
             <span>#1 Rated Canteen on Campus</span>
-          </div>
+          </div> */}
           <h1 className="htitle">
             Fresh   <span className="hl">Campus Food,</span>
             <br />
