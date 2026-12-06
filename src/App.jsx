@@ -25,7 +25,7 @@ import ViewMenu from "./components/user/ViewMenu";
 import AddToCart from "./components/user/AddToCart";
 import Orders from "./components/user/Orders";
 import AllOrders from "./components/admin/orders/AllOrders";
-import ChatBotComponent from "./components/user/ChatBot";
+// import ChatBotComponent from "./components/user/ChatBot";
 
 
 export default function App(){
@@ -64,7 +64,7 @@ export default function App(){
             </BrowserRouter>
 
         <ToastContainer/>
-<ChatBotComponent />
+{/* <ChatBotComponent /> */}
         </>
     )
 }

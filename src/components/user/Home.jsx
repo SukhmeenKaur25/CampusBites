@@ -113,7 +113,7 @@ function Home(){
     </div>
   </section>
   {/* MARQUEE */}
-  <div className="mqsec">
+  {/* <div className="mqsec">
     <div className="mqtrack">
       <div className="mqitem">
         <i className="fas fa-circle" />
@@ -172,7 +172,7 @@ function Home(){
         Grilled Sandwiches
       </div>
     </div>
-  </div>
+  </div> */}
   {/* CATEGORY */}
   {/* <section id="category">
     <div className="container">
