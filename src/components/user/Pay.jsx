@@ -50,20 +50,17 @@ const Pay = () => {
     return (
 
         <>
-            <div className='container' >
+           <div className="container mt-5 text-center">
+    <h3>Payment</h3>
+    <p>Complete your payment securely using Razorpay.</p>
 
-                <div>pay</div>
-                <input 
-                    value={price}
-                    onChange={(e)=>{
-                        setprice(e.target.value)
-                    }}
-                type="text" /> <br />
-
-                <button onClick={() => {
-                    handlePay(el.price)
-                }} className='btn btn-success'>pay</button>
-            </div>
+    <button
+        onClick={() => handlePay(el.price)}
+        className="btn btn-danger"
+    >
+        Pay ₹800
+    </button>
+</div>
         </>
     )
 }

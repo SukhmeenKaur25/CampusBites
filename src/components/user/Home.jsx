@@ -85,8 +85,8 @@ function Home(){
                 <i className="fas fa-fire" />
               </div>
               <div>
-                <span className="fcnum">Hot Deal</span>
-                <span className="fcsm">30% off today</span>
+                <span className="fcnum">Campus Bites</span>
+                <span className="fcsm">Your Campus Canteen</span>
               </div>
             </div>
             <div className="fcard fc2">
@@ -94,8 +94,8 @@ function Home(){
                 <i className="fas fa-star" />
               </div>
               <div>
-                <span className="fcnum">4.9/5</span>
-                <span className="fcsm">2k+ reviews</span>
+                <span className="fcnum">Food Menu</span>
+                <span className="fcsm">Explore Available Items</span>
               </div>
             </div>
             <div className="fcard fc3">
@@ -103,8 +103,8 @@ function Home(){
                 <i className="fas fa-clock" />
               </div>
               <div>
-                <span className="fcnum">20 min</span>
-                <span className="fcsm">Fast delivery</span>
+                <span className="fcnum">Easy Ordering</span>
+                <span className="fcsm">Order in a Few Clicks</span>
               </div>
             </div>
           </div>
@@ -755,174 +755,11 @@ function Home(){
       </div>
     </div>
   </div>
-  {/* SPECIAL OFFER */}
-  <section id="special">
-    <div className="spbg" />
-    <div className="container" style={{ position: "relative", zIndex: 2 }}>
-      <div className="row align-items-center g-5">
-        <div className="col-lg-6" data-aos="fade-right">
-          <div className="sptag">
-            <i className="fas fa-bolt me-1" />
-            Limited Time Offer
-          </div>
-          <h2 className="sptitle">
-            Get 30% Off
-            <br />
-            Our Signature
-            <br />
-            <span>Burger</span> Meal
-          </h2>
-          <p className="spdesc">
-            Don't miss our weekend special - grab our award-winning signature
-            burger combo with loaded fries and a premium shake at an unbeatable
-            price.
-          </p>
-          <div className="cdwrap">
-            <div className="cditem">
-              <span className="cdnum" id="cdH">
-                08
-              </span>
-              <span className="cdlbl">Hours</span>
-            </div>
-            <div className="cditem">
-              <span className="cdnum" id="cdM">
-                45
-              </span>
-              <span className="cdlbl">Minutes</span>
-            </div>
-            <div className="cditem">
-              <span className="cdnum" id="cdS">
-                30
-              </span>
-              <span className="cdlbl">Seconds</span>
-            </div>
-          </div>
-          <a href="#menu" className="btn-red">
-            <i className="fas fa-shopping-cart" />
-            Grab the Deal
-          </a>
-        </div>
-        <div className="col-lg-6" data-aos="fade-left">
-          <div className="spimgw">
-            <div className="spglow" />
-            <div className="sppbdg">
-              <span className="old">$24.99</span>
-              <span className="np">$17.49</span>
-            </div>
-            <img src="img/off-img.jpg" alt="Special Burger" />
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
   {/* ============================================================
    GALLERY � FIX 7 (click opens detail popup)
    ============================================================ */}
-  <section id="gallery">
-    <div className="container">
-      <div className="text-center mb-5" data-aos="fade-up">
-        <span className="slbl">Food Showcase</span>
-        <h2 className="stitle">
-          Let's See Our <span>Fast Food</span>
-        </h2>
-        <div className="sline" />
-      </div>
-      <div className="ggrid" data-aos="fade-up">
-        <div
-          className="gitem"
-          data-gi={0}
-          data-gimg="img/portfolio/work1.jpg"
-          data-gtitle="Gourmet Burgers"
-          data-gdesc="Our award-winning smash burgers, hand-crafted with 100% premium beef, aged cheddar and house-made sauces."
-        >
-          <img src="img/portfolio/work1.jpg" alt="Burgers" />
-          <div className="gover">
-            <span>
-              <i className="fas fa-expand-alt" /> Gourmet Burgers
-            </span>
-          </div>
-        </div>
-        <div
-          className="gitem"
-          data-gi={1}
-          data-gimg="img/portfolio/work2.jpg"
-          data-gtitle="Wood-Fired Pizza"
-          data-gdesc="Authentic Neapolitan-style pizzas fired at 900deg F in our wood-burning stone oven for the perfect char."
-        >
-          <img src="img/portfolio/work2.jpg" alt="Pizza" />
-          <div className="gover">
-            <span>
-              <i className="fas fa-expand-alt" /> Wood-Fired Pizza
-            </span>
-          </div>
-        </div>
-        <div
-          className="gitem"
-          data-gi={2}
-          data-gimg="img/portfolio/work3.jpg"
-          data-gtitle="Crispy Fried Chicken"
-          data-gdesc="Double-brined, hand-battered chicken fried to golden perfection using our 15-spice secret blend."
-        >
-          <img src="img/portfolio/work3.jpg" alt="Chicken" />
-          <div className="gover">
-            <span>
-              <i className="fas fa-expand-alt" /> Crispy Fried Chicken
-            </span>
-          </div>
-        </div>
-        <div
-          className="gitem"
-          data-gi={3}
-          data-gimg="img/portfolio/work4.jpg"
-          data-gtitle="Sweet Desserts"
-          data-gdesc="Handcrafted desserts - from molten lava cakes to artisan ice cream sundaes and seasonal pastries."
-        >
-          <img src="img/portfolio/work4.jpg" alt="Desserts" />
-          <div className="gover">
-            <span>
-              <i className="fas fa-expand-alt" /> Sweet Desserts
-            </span>
-          </div>
-        </div>
-        <div
-          className="gitem"
-          data-gi={4}
-          data-gimg="img/portfolio/work5.jpg"
-          data-gtitle="Fresh Wraps & Rolls"
-          data-gdesc="Loaded fresh wraps packed with grilled proteins, crunchy vegetables and our house-made sauces."
-        >
-          <img src="img/portfolio/work5.jpg" alt="Wraps" />
-          <div className="gover">
-            <span>
-              <i className="fas fa-expand-alt" /> Fresh Wraps &amp; Rolls
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+
   {/* FIX 7 � GALLERY POPUP */}
-  <div id="galPop">
-    <div className="gpbox">
-      <button className="gpclose" id="gpClose">
-        <i className="fas fa-times" />
-      </button>
-      {/* <img id="gpImg" src="" alt="" /> */}
-      <div className="gpcap">
-        <h5 id="gpTitle" />
-        <p id="gpDesc" />
-      </div>
-      <div className="gpnav">
-        <button id="gpPrev">
-          <i className="fas fa-chevron-left me-1" />
-          Prev
-        </button>
-        <button id="gpNext">
-          Next <i className="fas fa-chevron-right ms-1" />
-        </button>
-      </div>
-    </div>
-  </div>
   {/* ============================================================
    HISTORY � FIX 8 (alternating left/right text)
    ============================================================ */}
@@ -1319,122 +1156,8 @@ function Home(){
     </div>
   </section> */}
   <OpeningHours/>
-  {/* TESTIMONIALS */}
-  <section id="testimonials">
-    <div className="container">
-      <div className="text-center mb-5" data-aos="fade-up">
-        <span className="slbl">What People Say</span>
-        <h2 className="stitle">
-          Our Customers <span>Feedback</span>
-        </h2>
-        <div className="sline" />
-      </div>
-      <div className="swiper tesSwiper" data-aos="fade-up">
-        <div className="swiper-wrapper">
-          <div className="swiper-slide">
-            <div className="tescard">
-              <div className="tesq">"</div>
-              <div className="tess">
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-              </div>
-              <p className="testxt">
-                Honestly the best burgers I've ever had. The smash burger is
-                incredible - perfectly crispy edges, juicy inside, and those
-                pickles! We come every Friday now.
-              </p>
-              <div className="tesauth">
-                <img src="img/testimonial/1.jpg" alt="" />
-                <div>
-                  <div className="tesnm">Monica Wilber</div>
-                  <div className="tesrl">Regular Customer</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="swiper-slide">
-            <div className="tescard">
-              <div className="tesq">"</div>
-              <div className="tess">
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-              </div>
-              <p className="testxt">
-                Ordered delivery and the food arrived hot and fresh in 22
-                minutes. Portions are generous. Sarab has become my go-to
-                comfort food spot without question.
-              </p>
-              <div className="tesauth">
-                <img src="img/testimonial/2.jpg" alt="" />
-                <div>
-                  <div className="tesnm">Cameron Fox</div>
-                  <div className="tesrl">Food Blogger</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="swiper-slide">
-            <div className="tescard">
-              <div className="tesq">"</div>
-              <div className="tess">
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-              </div>
-              <p className="testxt">
-                The truffle pasta blew my mind. I didn't expect that quality
-                from a fast food place. Great ambiance, super friendly staff.
-                Highly recommended!
-              </p>
-              <div className="tesauth">
-                <img src="img/testimonial/3.jpg" alt="" />
-                <div>
-                  <div className="tesnm">Priya Sharma</div>
-                  <div className="tesrl">Food Enthusiast</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="swiper-slide">
-            <div className="tescard">
-              <div className="tesq">"</div>
-              <div className="tess">
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-                <i className="fas fa-star" />
-              </div>
-              <p className="testxt">
-                Catered our office party of 50 people and everything was
-                flawless. Fresh, delicious, on time and well presented.
-                Nashville chicken was the absolute star!
-              </p>
-              <div className="tesauth">
-                <img src="img/testimonial/4.jpg" alt="" />
-                <div>
-                  <div className="tesnm">David Park</div>
-                  <div className="tesrl">Corporate Client</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="swiper-pagination mt-4"
-          style={{ position: "static" }}
-        />
-      </div>
-    </div>
-  </section>
+
+ 
   {/* RESERVATION FORM */}
   {/* <section id="reservation">
     <div className="container">
@@ -1689,165 +1412,8 @@ function Home(){
     </div>
   </section> */}
   {/* BLOG */}
-  <section id="blog">
-    <div className="container">
-      <div className="text-center mb-5" data-aos="fade-up">
-        <span className="slbl">News &amp; Updates</span>
-        <h2 className="stitle">
-          Our Latest <span>Blog</span> Posts
-        </h2>
-        <div className="sline" />
-      </div>
-      <div className="row g-4">
-        <div
-          className="col-md-6 col-lg-4"
-          data-aos="fade-up"
-          data-aos-delay={0}
-        >
-          <div className="blcard">
-            <div className="blimg">
-              <img src="img/blog/1.jpg" alt="" />
-              <div className="bldatebdg">
-                <span className="bd">14</span>
-                <span className="bm">Mar</span>
-              </div>
-            </div>
-            <div className="blbody">
-              <div className="bltag">Food &amp; Health</div>
-              <div className="bltit">
-                <a href="#">Healthy Fast Food: A Myth or Beautiful Reality</a>
-              </div>
-              <div className="blmeta">
-                <span>
-                  <i className="fas fa-user" />
-                  James Writer
-                </span>
-                <span>
-                  <i className="fas fa-comment" />
-                  24 Comments
-                </span>
-              </div>
-              <a href="#" className="blmore">
-                Read More <i className="fas fa-arrow-right" />
-              </a>
-            </div>
-          </div>
-        </div>
-        <div
-          className="col-md-6 col-lg-4"
-          data-aos="fade-up"
-          data-aos-delay={80}
-        >
-          <div className="blcard">
-            <div className="blimg">
-              <img src="img/blog/2.jpg" alt="" />
-              <div className="bldatebdg">
-                <span className="bd">28</span>
-                <span className="bm">Feb</span>
-              </div>
-            </div>
-            <div className="blbody">
-              <div className="bltag">Food Science</div>
-              <div className="bltit">
-                <a href="#">
-                  Is Fast Food Getting Healthier? Here's What We Found
-                </a>
-              </div>
-              <div className="blmeta">
-                <span>
-                  <i className="fas fa-user" />
-                  Sarah Grain
-                </span>
-                <span>
-                  <i className="fas fa-comment" />
-                  18 Comments
-                </span>
-              </div>
-              <a href="#" className="blmore">
-                Read More <i className="fas fa-arrow-right" />
-              </a>
-            </div>
-          </div>
-        </div>
-        <div
-          className="col-md-6 col-lg-4"
-          data-aos="fade-up"
-          data-aos-delay={160}
-        >
-          <div className="blcard">
-            <div className="blimg">
-              <img src="img/blog/3.jpg" alt="" />
-              <div className="bldatebdg">
-                <span className="bd">05</span>
-                <span className="bm">Jan</span>
-              </div>
-            </div>
-            <div className="blbody">
-              <div className="bltag">Recipes</div>
-              <div className="bltit">
-                <a href="#">
-                  Innovative Hot Chickpeas Flake Crackin' Recipe at Home
-                </a>
-              </div>
-              <div className="blmeta">
-                <span>
-                  <i className="fas fa-user" />
-                  Chef Marcus
-                </span>
-                <span>
-                  <i className="fas fa-comment" />
-                  32 Comments
-                </span>
-              </div>
-              <a href="#" className="blmore">
-                Read More <i className="fas fa-arrow-right" />
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
   {/* NEWSLETTER */}
-  <section id="newsletter">
-    <div className="nlbg" />
-    <div className="container">
-      <div className="nlw text-center" data-aos="zoom-in">
-        <span className="slbl" style={{ color: "rgba(255,255,255,.7)" }}>
-          Stay Connected
-        </span>
-        <h2 className="mb-3" style={{ color: "#fff" }}>
-          Subscribe &amp; Get Exclusive{" "}
-          <span style={{ color: "var(--secondary)" }}>Deals</span>
-        </h2>
-        <p className="mb-4" style={{ color: "rgba(255,255,255,.78)" }}>
-          Get 15% off your first order plus early access to new menu items
-        </p>
-        <div className="nl-form-wrap">
-          <input
-            className="nlinput"
-            type="email"
-            id="nlEmail"
-            placeholder="Enter your email address..."
-          />
-          <button className="nlbtn" id="nlBtn">
-            <i className="fas fa-paper-plane me-1" />
-            Subscribe
-          </button>
-        </div>
-        <p
-          style={{
-            color: "rgba(255,255,255,.45)",
-            fontSize: ".76rem",
-            marginTop: 11
-          }}
-        >
-          <i className="fas fa-lock me-1" />
-          No spam, unsubscribe anytime.
-        </p>
-      </div>
-    </div>
-  </section>
+
   {/* ============================================================
    FIX 6 � CONTACT FORM
    ============================================================ */}

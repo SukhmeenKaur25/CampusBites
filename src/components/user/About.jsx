@@ -7,14 +7,7 @@ function About(){
       <div className="row align-items-center g-5">
         <div className="col-lg-5" data-aos="fade-right">
           <div className="astack">
-            <div className="aexp">
-              <span className="anum">850+</span>
-              <small>
-                Happy
-                <br />
-                Students
-              </small>
-            </div>
+          
             <div className="amain">
               <img src="img/about1.jpg" alt="Restaurant" />
             </div>
@@ -26,9 +19,9 @@ function About(){
         <div className="col-lg-7" data-aos="fade-left">
           <span className="slbl">Our Story</span>
           <h2 className="stitle text-start">
-            Welcome to Your 
+            Welcome to Campus Bites 
             <br />
-            your <span>Campus Canteen</span>
+            <span>Your College Canteen</span>
           </h2>
           <div className="sline lft" />
           <p className="sdesc mb-4">
@@ -36,7 +29,7 @@ function About(){
 
 
 
-We started Campus Bites with one simple goal — give students fresh, affordable food between classes without the long wait. What began as a small canteen counter has grown into the go-to food spot for hundreds of students every day. Same great taste, faster than ever, right on campus.
+Campus Bites is a college canteen ordering system designed to make food ordering easier for students. Students can explore food categories, view available items, add food to their cart and place orders online.
           </p>
           <div className="mb-4">
             <div className="fti">
@@ -66,16 +59,16 @@ We started Campus Bites with one simple goal — give students fresh, affordable
                 <i className="fas fa-shipping-fast" />
               </div>
               <div>
-                <h6>Lightning-Fast Delivery</h6>
+                <h6>Simple Order Management</h6>
                 <p>
-                  Order online and get hot, fresh food delivered across campus in just 20 minutes.
+                  Students can place orders online and receive an order token after successful payment.
                 </p>
               </div>
             </div>
           </div>
           <a href="#menu" className="btn-red">
             <i className="fas fa-book-open" />
-            View Full Menu
+            Explore Menu
           </a>
         </div>
       </div>

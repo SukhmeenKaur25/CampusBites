@@ -95,7 +95,7 @@ const AddToCart = () => {
 
     Swal.fire({
       title: "Are you sure?",
-      text: "You won't be able to revert this!",
+      text: "Do you want to remove this item from your cart?",
       icon: "warning",
       showCancelButton: true,
       confirmButtonColor: "#3085d6",
@@ -320,7 +320,7 @@ const AddToCart = () => {
   </Link>
 
   <button
-  className="btn btn-success btn-lg"
+  className="btn btn-danger btn-lg"
   onClick={() => handlePay(GrandTotal())}
 >
   Pay Now

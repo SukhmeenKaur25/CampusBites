@@ -32,8 +32,7 @@ function ViewCategory() {
                         </h2>
                         <div className="sline" />
                         <p className="sdesc mx-auto" style={{ maxWidth: 480 }}>
-                            From sizzling burgers to exotic world cuisines - find your favourite
-                            in our menu
+                           Explore the food categories available in your college canteen. 
                         </p>
                     </div>
                     <div className="row g-3 justify-content-center">
@@ -47,7 +46,7 @@ function ViewCategory() {
                                   <Link to={`/viewMenu/${el.id}`}
                                    style={{ textDecoration: "none" , color: "inherit"}}>
                                   <div className="catcard active" >
-                                        <img className="catimg" width={200} height={200} src={el.Image} alt="{el.CategoryName}" />
+                                        <img className="catimg" width={200} height={200} src={el.Image} alt={el.CategoryName} />
                                         <div className="catnm">{el.CategoryName}</div>
                                         <div className="catct">{el.Description}</div>
                                     </div>
