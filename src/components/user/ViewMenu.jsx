@@ -94,10 +94,10 @@ function ViewMenu() {
               ← Back to Categories
             </Link>
           </div>
-          <div className="text-center mb-5" data-aos="fade-up">
+          <div className="text-center mb-5" >
             <span className="slbl">What's Cooking</span>
         <h2 className="stitle">
-          Our Delicious <span>Menu</span>
+          Our Food <span>Menu</span>
 
               {!!id > 0 ? Data[0]?.categoryName : "Menu"}
             </h2>
@@ -114,7 +114,7 @@ function ViewMenu() {
                   <div
                     key={el.id}
                     className="col-sm-6 col-lg-4 mwrap"
-                    data-aos="fade-up"
+                    
                   >
                     <div
                       className="mcard"
@@ -124,9 +124,9 @@ function ViewMenu() {
                         {/* <div className="mbdg hot">
                           <i className="fas fa-star" /> Hot
                         </div> */}
-                        <div className="mhrt">
+                        {/* <div className="mhrt">
                           <i className="far fa-heart" />
-                        </div>
+                        </div> */}
                       </div>
                       <div className="mbody">
                         {/* <div className="mcat">{el.categoryName}
@@ -139,18 +139,14 @@ function ViewMenu() {
                             <div className="mprice">
                               ₹{el.price}
                             </div>
-                            <div className="mstars"> ⭐4.8
-                              {/* <i className="fas fa-star" />{" "}
-                                <span style={{ color: "#bbb", fontSize: ".7rem" }}>
-                                  (128)
-                                </span> */}
-                            </div>
                           </div>
-                          <button onClick={() => {
-                            AddToCart(el.id)
-                          }} className="madd" title="View Details">
-                            <i className="fas fa-plus" />
-                          </button>
+                          <button
+  onClick={() => AddToCart(el.id)}
+  className="madd"
+  title="Add to Cart"
+>
+  <i className="fas fa-plus" /> Add
+</button>
                         </div>
                       </div>
                     </div>
